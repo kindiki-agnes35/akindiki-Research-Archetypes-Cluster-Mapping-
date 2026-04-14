@@ -26,6 +26,9 @@ semantic_promise_data.json
 
 ## Dashboard
 https://mahmood726-cyber.github.io/africa-e156-students/health-disease/dashboards/research-archetypes.html  
+## Institutional Context
+
+This analysis was conducted by Kindiki Agnes at the Makerere University School of Public Health. It reflects a Ugandan perspective on the evolving role of African research systems, particularly the shift from externally driven studies toward locally led discovery and innovation.
 
 ## Author
 Kindiki Agnes, MHI  
