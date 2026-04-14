@@ -34,3 +34,34 @@ This analysis was conducted by Kindiki Agnes at the Makerere University School o
 Kindiki Agnes, MHI  
 School of Public Health  
 Makerere University, Uganda  
+
+## Co-authors
+
+Nabateregga Prossy   
+school of public health
+Makerere university
+Email:pnabateregga@musph.ac.ug   
+Tell;+256772017487     
+Orchid:0009-0004-6835-2237
+
+Christopher Tibamwenda, School of Public Health,
+Makerere University, Kampala, Uganda
+Email. christibba2000@gmail.com.
+Tel +256 709447107
+ORCID: 0009-0008-2683-4771
+
+Jacob Muruhukye, School of Public Health,
+College of Health Sciences,
+Makerere University, Kampala, Uganda,
+Email: muruhukye.jacob@students.mak.ac.ug
+Tel: + 256 767 866 360.
+ORCID: 0009-0003-7534-7674
+
+Eyong Peter Ebot,
+Department of Public Health and Hygiene, 
+Faculty of Health Sciences, University of Buea,
+P.O Box 63, Buea, Cameroon.
+Email: eyongpeterebot@gmail.com,
+Tel: +237680897268,
+ORCID: 0009-0004-2964-1634
+
